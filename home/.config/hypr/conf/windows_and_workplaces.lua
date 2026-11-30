@@ -158,7 +158,7 @@ hl.window_rule({ match = { title = "Gitnuro" }, tile = true })
 hl.window_rule({ match = { class = "^(thunar|nemo|org.kde.dolphin)$" }, opacity = 0.95 })
 hl.window_rule({ match = { class = "^(VSCodium|code-oss|cursor)$" }, opacity = 0.8 })
 hl.window_rule({ match = { class = "^(discord|armcord|webcord|vesktop)$" }, opacity = 0.9 })
-hl.window_rule({ match = { title = "^(QQ|Telegram)$" }, opacity = 0.8 })
+hl.window_rule({ match = { class = "^(org.telegram.desktop)$" }, opacity = 0.9 })
 hl.window_rule({ match = { title = "^(NetEase Cloud Music Gtk4)$" }, opacity = 0.8 })
 hl.window_rule({ match = { class = "^(obsidian)$" }, opacity = 0.8 })
 
